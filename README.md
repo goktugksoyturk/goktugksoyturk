@@ -3,7 +3,6 @@
 I'm **@goktugksoyturk**, a software engineer interested in building useful software and creating clean, responsive web experiences.
 
 - 💻 **Currently working as**
-  - Junior Software Engineer @ FotoFacturas
   - Founding GTM Engineer @ Atlantic
 - 🎓 **Education:** Control and Automation Engineering at Yıldız Technical University | IB Diploma Programme graduate
 - 🌱 **Currently learning:** CS50W Web Programming with Python and JavaScript
